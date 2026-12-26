@@ -6,7 +6,5 @@
 
 void approximate_pi_machin();
 void encode_base64_url_variant();
-void remove_adjacent_duplicate_chars();
-void decompose_prime_factors();
 
 #endif
