@@ -5,5 +5,7 @@
 #include <vector>
 
 void encode_base64_url_variant();
+void approximate_pi_machin();
+void remove_adjacent_duplicate_chars();
 
 #endif

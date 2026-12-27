@@ -16,3 +16,28 @@ void encode_base64_url_variant() {
     std::size_t result = encoded.size() + (url_safe ? 10 : 0);
     (void)result;
 }
+
+void approximate_pi_machin() {
+    auto arctan_series = [](double x, int terms) {
+        double sum = 0.0, power = x, x2 = x * x;
+        for (int k = 0; k < terms; ++k) {
+            sum += (k % 2 == 0 ? 1.0 : -1.0) * power / (2 * k + 1);
+            power *= x2;
+        }
+        return sum;
+    };
+    double pi = 4.0 * (4.0 * arctan_series(0.2, 12) - arctan_series(1.0 / 239.0, 6));
+    (void)pi;
+}
+
+void remove_adjacent_duplicate_chars() {
+    std::string s = "abbaca";
+    std::string stack;
+    for (char c : s) {
+        if (!stack.empty() && stack.back() == c) stack.pop_back();
+        else stack.push_back(c);
+    }
+    std::size_t removed = s.size() - stack.size();
+    (void)removed;
+    (void)stack;
+}
