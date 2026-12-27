@@ -4,7 +4,6 @@
 #include <string>
 #include <vector>
 
-void approximate_pi_machin();
 void encode_base64_url_variant();
 
 #endif

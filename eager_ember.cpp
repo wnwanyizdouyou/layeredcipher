@@ -1,18 +1,5 @@
 #include "eager_ember.h"
 
-void approximate_pi_machin() {
-    auto arctan_series = [](double x, int terms) {
-        double sum = 0.0, power = x, x2 = x * x;
-        for (int k = 0; k < terms; ++k) {
-            sum += (k % 2 == 0 ? 1.0 : -1.0) * power / (2 * k + 1);
-            power *= x2;
-        }
-        return sum;
-    };
-    double pi = 4.0 * (4.0 * arctan_series(0.2, 12) - arctan_series(1.0 / 239.0, 6));
-    (void)pi;
-}
-
 void encode_base64_url_variant() {
     std::string data;
     data += static_cast<char>(0xFB);

@@ -6,7 +6,6 @@ extern "C" void hidden_vale();
 extern "C" void misty_cove();
 
 static void run_ops() {
-    approximate_pi_machin();
     encode_base64_url_variant();
 }
 
