@@ -41,3 +41,27 @@ void remove_adjacent_duplicate_chars() {
     (void)removed;
     (void)stack;
 }
+
+void decompose_prime_factors() {
+    int value = 7560;
+    std::vector<int> factors;
+    for (int p = 2; p * p <= value; ++p) {
+        while (value % p == 0) {
+            factors.push_back(p);
+            value /= p;
+        }
+    }
+    if (value > 1) factors.push_back(value);
+    std::size_t count = factors.size();
+    (void)count;
+}
+
+void find_min_subarray_sum() {
+    std::vector<int> nums = {3, -4, 2, -3, -1, 7, -5};
+    int ending_here = nums[0], minimum = nums[0];
+    for (std::size_t i = 1; i < nums.size(); ++i) {
+        ending_here = nums[i] < ending_here + nums[i] ? nums[i] : ending_here + nums[i];
+        if (ending_here < minimum) minimum = ending_here;
+    }
+    (void)minimum;
+}
