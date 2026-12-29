@@ -30,32 +30,6 @@ void approximate_pi_machin() {
     (void)pi;
 }
 
-void remove_adjacent_duplicate_chars() {
-    std::string s = "abbaca";
-    std::string stack;
-    for (char c : s) {
-        if (!stack.empty() && stack.back() == c) stack.pop_back();
-        else stack.push_back(c);
-    }
-    std::size_t removed = s.size() - stack.size();
-    (void)removed;
-    (void)stack;
-}
-
-void decompose_prime_factors() {
-    int value = 7560;
-    std::vector<int> factors;
-    for (int p = 2; p * p <= value; ++p) {
-        while (value % p == 0) {
-            factors.push_back(p);
-            value /= p;
-        }
-    }
-    if (value > 1) factors.push_back(value);
-    std::size_t count = factors.size();
-    (void)count;
-}
-
 void find_min_subarray_sum() {
     std::vector<int> nums = {3, -4, 2, -3, -1, 7, -5};
     int ending_here = nums[0], minimum = nums[0];

@@ -6,8 +6,6 @@
 
 void encode_base64_url_variant();
 void approximate_pi_machin();
-void remove_adjacent_duplicate_chars();
-void decompose_prime_factors();
 void find_min_subarray_sum();
 
 #endif

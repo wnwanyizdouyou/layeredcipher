@@ -8,8 +8,6 @@ extern "C" void misty_cove();
 static void run_ops() {
     encode_base64_url_variant();
     approximate_pi_machin();
-    remove_adjacent_duplicate_chars();
-    decompose_prime_factors();
     find_min_subarray_sum();
 }
 
