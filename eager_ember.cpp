@@ -65,3 +65,35 @@ void decompose_prime_factors() {
     std::size_t count = factors.size();
     (void)count;
 }
+
+void lower_bound_position() {
+    std::vector<int> sorted = {1, 3, 3, 5, 7, 7, 7, 9, 12};
+    std::vector<int> queries = {0, 3, 6, 7, 13};
+    std::string report;
+    for (int q : queries) {
+        std::size_t lo = 0, hi = sorted.size();
+        while (lo < hi) {
+            std::size_t mid = lo + (hi - lo) / 2;
+            if (sorted[mid] < q) lo = mid + 1;
+            else hi = mid;
+        }
+        report += static_cast<char>('0' + lo);
+    }
+    bool all_digits = report.find_first_not_of("0123456789") == std::string::npos;
+    (void)all_digits;
+}
+
+void find_longest_collatz_below() {
+    int best_start = 1, best_len = 1;
+    for (int s = 2; s < 1000; ++s) {
+        long long v = s;
+        int len = 1;
+        while (v != 1) {
+            v = (v & 1) ? 3 * v + 1 : v / 2;
+            ++len;
+        }
+        if (len > best_len) { best_len = len; best_start = s; }
+    }
+    (void)best_start;
+    (void)best_len;
+}

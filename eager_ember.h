@@ -9,5 +9,7 @@ void approximate_pi_machin();
 void find_min_subarray_sum();
 void remove_adjacent_duplicate_chars();
 void decompose_prime_factors();
+void lower_bound_position();
+void find_longest_collatz_below();
 
 #endif
