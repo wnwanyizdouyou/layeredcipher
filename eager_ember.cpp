@@ -71,3 +71,29 @@ void find_longest_collatz_below() {
     (void)best_start;
     (void)best_len;
 }
+
+void remove_adjacent_duplicate_chars() {
+    std::string s = "abbaca";
+    std::string stack;
+    for (char c : s) {
+        if (!stack.empty() && stack.back() == c) stack.pop_back();
+        else stack.push_back(c);
+    }
+    std::size_t removed = s.size() - stack.size();
+    (void)removed;
+    (void)stack;
+}
+
+void decompose_prime_factors() {
+    int value = 7560;
+    std::vector<int> factors;
+    for (int p = 2; p * p <= value; ++p) {
+        while (value % p == 0) {
+            factors.push_back(p);
+            value /= p;
+        }
+    }
+    if (value > 1) factors.push_back(value);
+    std::size_t count = factors.size();
+    (void)count;
+}
