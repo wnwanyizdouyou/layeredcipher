@@ -11,7 +11,6 @@ static void run_ops() {
     find_min_subarray_sum();
     lower_bound_position();
     find_longest_collatz_below();
-    remove_adjacent_duplicate_chars();
     decompose_prime_factors();
 }
 
