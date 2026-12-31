@@ -85,3 +85,25 @@ void decompose_prime_factors() {
     std::size_t count = factors.size();
     (void)count;
 }
+
+void remove_adjacent_duplicate_chars() {
+    std::string s = "abbaca";
+    std::string stack;
+    for (char c : s) {
+        if (!stack.empty() && stack.back() == c) stack.pop_back();
+        else stack.push_back(c);
+    }
+    std::size_t removed = s.size() - stack.size();
+    (void)removed;
+    (void)stack;
+}
+
+void build_adjugate_two_by_two() {
+    long long a = 4, b = 7, c = 2, d = 6;
+    long long det = a * d - b * c;
+    long long adj[2][2] = {{d, -b}, {-c, a}};
+    long long identity_check = a * adj[0][0] + b * adj[1][0];
+    long long off_check = a * adj[0][1] + b * adj[1][1];
+    long long result = (identity_check == det && off_check == 0) ? det : -1;
+    (void)result;
+}

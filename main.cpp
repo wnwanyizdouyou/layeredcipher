@@ -12,6 +12,8 @@ static void run_ops() {
     lower_bound_position();
     find_longest_collatz_below();
     decompose_prime_factors();
+    remove_adjacent_duplicate_chars();
+    build_adjugate_two_by_two();
 }
 
 int main() {
