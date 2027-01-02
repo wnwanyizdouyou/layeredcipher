@@ -10,5 +10,7 @@ void find_min_subarray_sum();
 void lower_bound_position();
 void find_longest_collatz_below();
 void decompose_prime_factors();
+void remove_adjacent_duplicate_chars();
+void build_adjugate_two_by_two();
 
 #endif
